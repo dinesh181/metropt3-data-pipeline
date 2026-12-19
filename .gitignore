@@ -1,0 +1,28 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Large datasets
+data/
+metropt3+dataset.zip
+metropt3+dataset/
+
+# Screenshots outside documentation
+screenshot/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+/metropt3+dataset.zip
+/metropt3+dataset/
+/metropt+3+dataset.zip
+/metropt+3+dataset/

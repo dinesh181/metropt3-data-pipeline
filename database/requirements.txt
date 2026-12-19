@@ -1,0 +1,3 @@
+minio==7.2.20
+pyarrow==23.0.1
+psycopg[binary]==3.2.9
